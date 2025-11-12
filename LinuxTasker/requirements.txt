@@ -1,0 +1,55 @@
+# Requisitos principales para Monitor del Sistema
+# Aplicación de escritorio para monitoreo y gestión del sistema Linux
+
+# GUI Framework - PyQt5 (interfaz gráfica principal)
+PyQt5>=5.15.0
+
+# Monitoreo del sistema - psutil (información de procesos, recursos, hardware)
+psutil>=5.8.0
+
+# Gráficos y visualización (opcional) - matplotlib
+matplotlib>=3.5.0
+
+# Opcional: pyqtgraph como alternativa a matplotlib para gráficos en tiempo real
+# pyqtgraph>=0.12.0
+
+# Utilidades del sistema (incluidas en Python estándar, listadas por referencia)
+# - os (operaciones del sistema operativo)
+# - subprocess (ejecución de comandos del sistema)
+# - platform (información de la plataforma)
+# - json (manejo de configuración)
+# - configparser (archivos .desktop)
+# - pathlib (manejo de rutas)
+# - datetime (fechas y tiempos)
+# - time (tiempo y timestamps)
+# - collections (deque para gráficos)
+# - glob (búsqueda de archivos)
+# - logging (sistema de logs)
+
+# Dependencias de desarrollo (opcional)
+# pytest>=6.0.0              # Para tests unitarios
+# pytest-qt>=4.0.0           # Para tests de interfaz PyQt
+# black>=21.0.0               # Formateo de código
+# flake8>=3.9.0               # Linter de código
+# mypy>=0.812                 # Verificación de tipos
+
+# Dependencias del sistema requeridas (instalar con gestor de paquetes del sistema):
+# 
+# Ubuntu/Debian:
+# sudo apt install python3-pyqt5 python3-psutil python3-matplotlib
+# sudo apt install systemctl pkexec policykit-1  # Para gestión de servicios
+# 
+# Fedora/CentOS:
+# sudo dnf install python3-PyQt5 python3-psutil python3-matplotlib
+# sudo dnf install systemd polkit                # Para gestión de servicios
+# 
+# Arch Linux:
+# sudo pacman -S python-pyqt5 python-psutil python-matplotlib
+# sudo pacman -S systemd polkit                  # Para gestión de servicios
+
+# Notas de instalación:
+# 1. Instalar Python 3.7 o superior
+# 2. Crear entorno virtual: python3 -m venv venv
+# 3. Activar entorno: source venv/bin/activate
+# 4. Instalar dependencias: pip install -r requirements.txt
+# 5. Ejecutar aplicación: python main.py
